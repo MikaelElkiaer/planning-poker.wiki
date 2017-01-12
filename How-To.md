@@ -1,6 +1,6 @@
 # How To Use Planning Poker
-![Home Screen](http://imgur.com/iv47j5I)
-![Game Screen](http://imgur.com/jefYYh1)
+![Home Screen](http://imgur.com/iv47j5I.png)
+![Game Screen](http://imgur.com/jefYYh1.png)
 
 ## Creating a game
 A new game is created by clicking the Create Game on the Home screen.
